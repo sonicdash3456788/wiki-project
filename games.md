@@ -1,2 +1,2 @@
-Dit is is waar Sonic-spelletjes kort wordt uitgelegd.
+Beleef de wonderlijke avonturen met Sonic en zijn vrienden mee!
 
